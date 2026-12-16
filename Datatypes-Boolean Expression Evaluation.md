@@ -15,7 +15,11 @@ To write a Python program that evaluates and prints the results of boolean and a
 8. Print the value of `d` with the label "d:".
 
 ## 💻 Program
-Add Code here
+<img width="295" height="266" alt="image" src="https://github.com/user-attachments/assets/3268a516-2bfc-40cf-b369-b9c8c5e85f50" />
+
 
 ## Output
+<img width="322" height="270" alt="image" src="https://github.com/user-attachments/assets/d8f6a049-0fd6-4c2c-9ccf-811b0fd069dc" />
+
 ## Result
+The Python program successfully evaluated boolean and arithmetic expressions involving `True` and `False`, demonstrating that `True` behaves as `1` and `False` behaves as `0` in numeric and equality contexts.
